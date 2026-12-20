@@ -13,6 +13,20 @@ To write a Python program that handles an **IndexError** when trying to access a
 ## 🧾 Program
 Add code here
 
+list1 = [10, 20, 30, 40]
+
+try:
+    print(list1[5])
+except IndexError:
+    print("You're out of list range")
+
 ## Output
 
+<img width="1447" height="343" alt="image" src="https://github.com/user-attachments/assets/878f56ba-30b1-4058-a3af-9d718c03569e" />
+
+
+
+
 ## Result
+
+Thus, the Python program to handle an IndexError when accessing an element beyond the range of a list using a try-except block was written and executed successfully, and the output was verified.
